@@ -1,0 +1,1 @@
+This project is a real-world chat application developed using modern technologies including React and Socket.io. The application is fully operational, and the entire codebase can be found in the attached file.
